@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 18" width="1000" height="18" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="lineG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050507" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#6B000D"/>
+      <stop offset="50%" stop-color="#FF1E2D"/>
+      <stop offset="80%" stop-color="#6B000D"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="g" x="-10%" y="-80%" width="120%" height="260%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="0" y="8" width="1000" height="2" fill="url(#lineG)"/>
+  <polygon points="500,2 508,9 500,16 492,9" fill="#FF1E2D" filter="url(#g)">
+    <animate attributeName="opacity" values="1;0.45;1" dur="2.2s" repeatCount="indefinite"/>
+  </polygon>
+  <circle cx="470" cy="9" r="2" fill="#FF4D5A"/>
+  <circle cx="530" cy="9" r="2" fill="#FF4D5A"/>
+</svg>
