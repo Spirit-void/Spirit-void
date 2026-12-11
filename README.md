@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- BESPOKE ANIMATED TACTICAL HERO BANNER -->
-<img src="./assets/hero-banner.svg" width="100%" alt="Fauzan Hazima — Spirit-void BIM Warrior & AI Automation Architect" />
+<img src="./assets/hero-hud-v2.svg" width="100%" alt="Fauzan Hazima — Spirit-void BIM Warrior & AI Automation Architect" />
 
 <br/>
 
